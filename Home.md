@@ -1,10 +1,8 @@
-Welcome to the Productividad-basada-en-herramientas-tecnologicas wiki!
-
-Manual de Información Técnica del Sistema.
+**Manual de Información Técnica del Sistema.**
 
 En esta sección se indica las cuestiones técnicas del sistema para el Administrador de Sistemas y/o el personal de Soporte de Sistemas.
 
-REQUERIMIENTOS:
+**REQUERIMIENTOS:**
 Hardware:
 Servidor con las siguientes características:
 Procesador Intel XEON 
