@@ -13,6 +13,7 @@ Software:
 Sistema Operativo Windows 2012 std
 Manejador de Base de Datos MySQL Workbench 8.0
 
+Links de acceso 
 
 
 
